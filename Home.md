@@ -1,1 +1,1 @@
-Welcome to the pylibrmn wiki!
+If you want to see pylibrmn in action please, see this [page](https://github.com/guziy/pylibrmn/wiki/Usage-examples).
