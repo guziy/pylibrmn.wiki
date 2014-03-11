@@ -1,4 +1,4 @@
-There is a cool way to generate basemap object for plotting geographic fields for the rotated pole projection stored in rpn files:
+Here is a cool way to generate basemap object for plotting geographic fields for the rotated pole projection stored in rpn files:
 
 ```python
 from rpn.rpn import RPN
