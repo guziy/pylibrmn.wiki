@@ -24,5 +24,5 @@ b = rll.get_basemap_object_for_lons_lats(lons2d, lats2d)
 x, y = b(lons2d, lats2d)
 b.drawcoastlines()
 img = b.pcolormesh(x, y, data)
-   b.colorbar()
+b.colorbar()
 ```
