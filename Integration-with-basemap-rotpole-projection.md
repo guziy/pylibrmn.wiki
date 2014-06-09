@@ -2,7 +2,7 @@ Here is a cool way to generate basemap object for plotting geographic fields for
 
 ```python
 from rpn.rpn import RPN
-from domains.rotated_lat_lon import RotatedLatLon
+from rpn.domains.rotated_lat_lon import RotatedLatLon
 
 #open the rpn file
 r = RPN(path)
