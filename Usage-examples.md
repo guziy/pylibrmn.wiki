@@ -1,5 +1,9 @@
 This is an example we've worked through with Kamel. You can find more usage examples [here] (https://github.com/guziy/pylibrmn/tree/master/src/rpn_use_examples).
 
+
+*Please, note that there are some more example links on the right sidebar of the current page*
+
+
 Import the module and use it.
 
     In [4]: from rpn.rpn import RPN
