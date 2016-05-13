@@ -1,4 +1,4 @@
-Here is an example based on a case required by Gemechu F., where he needed to get fields for different time steps and save it into a 3D numpy array with dimensions (time, lon, lat), for convenience.
+Here is an example based on a case required by Gemechu F., where he needed to get fields for different time steps and save it into a 3D numpy array with dimensions (time, lon, lat), for convenience. I've tried to make the example clearer by adding comments, hopefully, it'll help someone in the future.
 
 
 ```python
