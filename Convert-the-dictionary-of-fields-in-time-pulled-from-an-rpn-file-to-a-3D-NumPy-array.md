@@ -15,7 +15,8 @@ tt1 = r.get_all_time_records_for_name(varname="TJ")
 # get all the keys of the dictionary and sort them
 dates = list(sorted(tt1.keys()))
 
-# then pull the field according to the sorted dates from the dictionary and put them in the list, then convert it to the 
+# then pull the field according to the sorted dates from the dictionary 
+# and put them in the list, then convert it to the 
 # numpy array
 tt_3d = np.asarray([tt1[d] for d in dates])
 
