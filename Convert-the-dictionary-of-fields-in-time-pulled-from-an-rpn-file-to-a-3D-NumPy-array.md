@@ -7,7 +7,7 @@ from rpn import level_kinds
 import numpy as np
 
 # a) get your data into memory
-file_path = "/gs/project/ugh-612-aa/gemechu/NA_ARCHIVE/NA_class_teb/Samples/NA_class_teb__daily_1985_1990_TJ.rpn"
+file_path = "<path to the rpn standard file>"
 r = RPN(file_path)
 # tt1 is a dictionary {datetime: 2D numpy array},
 tt1 = r.get_all_time_records_for_name(varname="TJ")
