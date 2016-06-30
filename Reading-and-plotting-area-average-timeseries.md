@@ -1,5 +1,6 @@
 
-This example reads monthly mean fields from an RPN file and plots the area-average timeseries.
+This example reads monthly mean fields from an RPN file and plots the area-average timeseries. Thanks to Caio Ruman for providing the example code.
+
 ```python
 
 # coding: utf-8
