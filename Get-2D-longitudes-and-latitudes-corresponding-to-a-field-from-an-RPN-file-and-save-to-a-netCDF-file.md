@@ -14,7 +14,8 @@ af = r.get_first_record_for_name(varname="AF")   # read a first field with name 
 
 print(dir(r)) # Check what else the r object has to offer
 
-lons2d, lats2d = r.get_longitudes_and_latitudes_for_the_last_read_rec() # Extract the 2D longitudes and latitudes corresponding to the AF field
+# Extract the 2D longitudes and latitudes corresponding to the AF field
+lons2d, lats2d = r.get_longitudes_and_latitudes_for_the_last_read_rec() 
 
 # Save the data to the netCDF file
 from netCDF4 import Dataset
