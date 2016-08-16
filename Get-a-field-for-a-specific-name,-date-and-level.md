@@ -1,6 +1,6 @@
 Please, see the detailed comments below. Thanks to Olivier Lemoine for sharing the example.
 
-```pyhton
+```python
 from rpn.rpn import RPN
 from rpn import level_kinds
 from datetime import datetime
