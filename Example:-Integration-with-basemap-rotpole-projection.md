@@ -28,4 +28,4 @@ b.colorbar(img)
 ```
 
 
-You can find [here](https://github.com/guziy/pylibrmn/blob/master/src/rpn/tests/test_basemap_integration.py) a working example in the form of a nose test..
+You can find [here](https://github.com/guziy/pylibrmn/blob/master/src/rpn/tests/test_basemap_integration.py) a working example in the form of a nose test.
