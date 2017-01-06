@@ -1,3 +1,5 @@
+*NOTE* that you need at least version 0.0.28 of the library to make the following code work for you.
+
 This is an example of how you could quickly append some fields using the library to an existing rpn file. Basically this example converts rotated latlon coordinates (aka tic-tacs) into 2d fields LAT and LON and saves them into the file.
 This example also features a better way of opening rpn files using 'with' construct, so you are not required to write r.close() after you are done with the file.
 
