@@ -34,10 +34,10 @@ def main():
 
         print(info)
 
-        info["name"] = "LON"
+        info["varname"] = "LON"
         r.write_2d_field_clean(lons, properties=info)
 
-        info["name"] = "LAT"
+        info["varname"] = "LAT"
         r.write_2d_field_clean(lons, properties=info)
 
 
