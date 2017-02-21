@@ -2,4 +2,4 @@
 
 * Example of plotting data read from rpn files using `basemap` can be found [here](https://github.com/guziy/pylibrmn/wiki/Example:-Integration-with-basemap-rotpole-projection).
 
-* Exanple of writing to an rpn file can be found [here](https://github.com/guziy/pylibrmn/wiki/Write-a-variable-and-coordinates-to-a-new-RPN-file).
+* Example of writing to an rpn file can be found [here](https://github.com/guziy/pylibrmn/wiki/Write-a-variable-and-coordinates-to-a-new-RPN-file).
