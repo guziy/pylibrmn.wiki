@@ -38,7 +38,7 @@ def main():
         r.write_2d_field_clean(lons, properties=info)
 
         info["varname"] = "LAT"
-        r.write_2d_field_clean(lons, properties=info)
+        r.write_2d_field_clean(lats, properties=info)
 
 
 
